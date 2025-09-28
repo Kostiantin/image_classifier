@@ -37,10 +37,11 @@ Python packages used:
    cd image_classifier
 
 2. Create and activate a virtual environment:
+
     python3 -m venv .venv
+
     source .venv/bin/activate   # macOS/Linux
-    # or on Windows PowerShell:
-    # .\.venv\Scripts\activate
+    
 
 3. Install the dependencies:
     pip install --upgrade pip setuptools wheel
